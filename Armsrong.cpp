@@ -1,34 +1,38 @@
-#include<iostream>
-#include<cmath>
+#include <iostream>
+#include <cmath>
 using namespace std;
 
-int main() {
+bool isArmstrong(int a) {
+    int originalNumber = a, sum = 0, digits = 0;
     
-    for (int num = 100; num <= 10000; num++) {
-        int temp = num;
-        int sum = 0;
-        int digits = 0;
-
-        // Step 1: Count number of digits
-        while (temp != 0) {
-            temp = temp / 10;
-            digits++;
-        }
-
-        // Step 2: Reset temp to original number
-        temp = num;
-
-        // Step 3: Calculate sum of digits raised to the power of total digits
-        while (temp != 0) {
-            int r = temp % 10;                 // extract last digit
-            sum += ceil(pow(r, digits));       // add r^digits to sum
-            temp /= 10;                        // remove last digit
-        }
-
-        // Step 4: Compare sum with original number
-        if (num == sum)
-            cout << num << endl;                // print Armstrong number
+    // Counting digits of the entered number
+    int temp = a;
+    while (temp != 0) {
+        digits++;
+        temp = temp / 10;
     }
+
+    // Finding the cubes of each digits and the sum of them
+     temp=a;
+    while (temp != 0) {
+        int remainder = temp % 10;
+        sum += ceil(pow(remainder, digits));
+        temp = temp / 10;
+    }
+
+    return sum == originalNumber; // comparison, not assignment
+}
+
+int main() {
+    int n;
+    cout << "Enter any number : ";
+    cin >> n;
+    
+ // print the no is Armstrong or not
+    if (isArmstrong(n))
+        cout << "The number " << n << " is an Armstrong number." << endl;
+    else
+        cout << "The number " << n << " is not an Armstrong number." << endl;
 
     return 0;
 }

@@ -1,52 +1,25 @@
 #include<iostream>
 using namespace std;
 
-// Base Class
-class Shape {
-private:
-    float length, breadth;  // private members → hidden from outside
-public:
-    void setDimensions(float l, float b) {
-        length = l;
-        breadth = b;
+void Xstrcpy(char source[], char destination[]){
+    int i=0;
+    while (source[i]!=0){
+        destination[i]=source[i];
+        i++;
     }
+    destination[i]='\0';
 
-    float getLength() {
-        return length;
-    }
+    cout<<"After copying, Destination string is : "<<destination;
+}
+int main ( ) {
+    char source[100],destination[100];
 
-    float getBreadth() {
-        return breadth;
-    }
+    cout<<"Enter the Source string : ";
+    cin.getline(source,100);
 
-    void showDimensions() {
-        cout << "Length = " << length << ", Breadth = " << breadth << endl;
-    }
-};
+    cout<<"Enter the Destination string : ";
+    cin.getline(destination,100);
 
-// Derived Class
-class Rectangle : public Shape {
-public:
-    void area() {
-        cout << "Area of Rectangle = " << getLength() * getBreadth() << endl;
-    }
-    void perimeter() {
-        cout << "Perimeter of Rectangle = " << 2 * (getLength() + getBreadth()) << endl;
-    }
-};
-
-// Main Function
-int main() {
-    Rectangle r;
-    float l, b;
-
-    cout << "Enter length and breadth: ";
-    cin >> l >> b;
-
-    r.setDimensions(l, b);   // set dimensions (abstraction)
-    r.showDimensions();      // show dimensions
-    r.area();                // calculate area
-    r.perimeter();           // calculate perimeter
-
-    return 0;
+    Xstrcpy(source,destination);
+return 0;
 }

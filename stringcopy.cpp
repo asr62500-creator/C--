@@ -1,19 +1,22 @@
 #include<iostream>
 using namespace std;
-char* Xstrcopy(char source[]){
-    static char destination[200];int i =0;
-    while (source[i]!='\0'){
+
+void Xstrcpy(char source[], char destination[]){
+    int i=0;
+    while (source[i]!=0){
         destination[i]=source[i];
-        i++;
-    }destination[i]='\0';
-    return destination;
+        ;i++;
+    }
+    destination[i]='\0';
+
+    cout<<"After copying, Destination string is : "<<destination;
 }
 int main ( ) {
-char str[200];
-cout<<"Enter the string : ";
-cin.getline(str,200);
+    char source[100],destination[100];
 
-cout<<"CopiedString is : "<<Xstrcopy(str);
+    cout<<"Enter the Source string : ";
+    cin.getline(source,100);
 
+    Xstrcpy(source,destination);
 return 0;
 }

@@ -1,29 +1,30 @@
 #include<iostream>
 using namespace std;
 
-class sum1{
+class Add{
     int j,k,l;
     public: 
-    void sum (int x, int y){
-        cout<<"Sum = "<< x+y;
+    void add (int x, int y){
+        cout<<"Sum = "<< x+y<<endl;
     }
-    void sum(int x, int y, int z){
-        cout<<"Sum = "<<x+y+z;
+    void add(int x, int y, int z){
+        cout<<"Sum = "<<x+y+z<<endl;
     }
 
 };
 int main ( ) {
-    sum1 O1,O2;
+    Add a1;
     int x,y,z;
 
     cout<<"Enter two no.s : ";
     cin>>x>>y;
 
-    O1.sum(x,y);
+    a1.add(x,y);
 
+    cout<<"Enter two no.s : ";
     cin>>z;
     
-    O1.sum(x,y,z);
+    a1.add(x,y,z);
 
 return 0;
 }

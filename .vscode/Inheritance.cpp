@@ -2,9 +2,9 @@
 using namespace std;
 
 class rt{
-    
+    int l,b;
     public:
-    int l,b,a,p;
+    int a,p;
         void getdata(){
             cout<<"Enter the Lenght and Breadth : ";
             cin>>l>>b;
@@ -28,7 +28,7 @@ class rt1: public rt{
             cin>>h;
          }
          void volume(){
-            v=l*b*h;
+            v=a*h;
             cout<<"Volume is : "<<v<<endl;
          }
 
