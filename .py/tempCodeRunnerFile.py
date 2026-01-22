@@ -1,0 +1,12 @@
+# print("Hello World***** ") 
+# """
+# print("Hey Amit you are trying good ")
+# print(5,3,5)
+# '''
+# """
+# print("Hello \"\n\"World**------------**\"  ") # Printing Hello World
+
+# b =5
+# a= "Amit"
+# print(a)
+# print("the type of a is" , type(a))
