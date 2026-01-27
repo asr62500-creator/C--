@@ -4,7 +4,7 @@ print("Hey Amit you are trying good ")
 print(5,3,5)
 '''
 """
-print("Hello \"\n\"World**------------**\"  ") # Printing Hello World
+print("Hello World \n         \**------------**\"  ") # Printing Hello World
 
 b =5
 a= "Amit"
